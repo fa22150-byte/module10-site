@@ -1,83 +1,70 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Faraz — Module 10 Web Page</title>
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Faraz’s Favorite Movies & Actors</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <main class="container">
-    <header>
-      <h1>Faraz’s Web Page</h1>
-      <p class="note">ITE 152 • Module 10 • NVCC</p>
-    </header>
+  <header class="wrap">
+    <h1>Faraz’s Favorite Movies & Actors</h1>
+    <p>Simple demo page for ITE 152 Module 10.</p>
+  </header>
 
-    <section class="grid">
-      <article class="card">
-        <h2>Favorite Movies (Ordered List)</h2>
+  <!-- section 1: lists + image -->
+  <section class="wrap">
+    <h2>My Lists</h2>
+
+    <div class="grid">
+      <div>
+        <h3>Top 5 Movies</h3>
         <ol>
           <li>Interstellar</li>
-          <li>The Social Network</li>
           <li>Inception</li>
-          <li>The Martian</li>
-          <li>The Pursuit of Happyness</li>
+          <li>The Social Network</li>
+          <li>Dune</li>
+          <li>The Dark Knight</li>
         </ol>
-      </article>
+      </div>
 
-      <article class="card">
-        <h2>Favorite Actors (Unordered List)</h2>
+      <div>
+        <h3>Top 5 Actors</h3>
         <ul>
-          <li>Denzel Washington</li>
-          <li>Natalie Portman</li>
           <li>Leonardo DiCaprio</li>
-          <li>Emma Stone</li>
+          <li>Anne Hathaway</li>
           <li>Robert Downey Jr.</li>
+          <li>Tom Hanks</li>
+          <li>Viola Davis</li>
         </ul>
-      </article>
-    </section>
+      </div>
+    </div>
 
-    <section class="grid">
-      <article class="card">
-        <h2>Image</h2>
-        <figure>
-          <img src="faraz-image.png" alt="Dark blue banner image that says: Faraz’s Favorite Movies & Actors" />
-          <figcaption><small class="note">This is a simple banner image I created for this page.</small></figcaption>
-        </figure>
-      </article>
+    <p><img src="faraz-image.png" alt="Dark blue banner image that says: Faraz’s Favorite Movies & Actors"></p>
+  </section>
 
-      <article class="card">
-        <h2>Helpful Link</h2>
-        <p>New to HTML? Review this quick guide: 
-          <a href="https://www.w3schools.com/html" target="_blank" rel="noopener">W3Schools HTML Tutorial</a>.
-        </p>
-        <p class="note">External link included for rubric credit.</p>
-      </article>
-    </section>
+  <!-- section 2: media -->
+  <section class="wrap">
+    <h2>Video & Audio</h2>
 
-    <section class="card">
-      <h2>Video</h2>
-      <video controls width="100%" poster="faraz-image.png">
-        <source src="VideoSample.mp4" type="video/mp4" />
-        Sorry—your browser doesn’t support HTML5 video. You can <a href="VideoSample.mp4">download the video</a> instead.
-      </video>
-      <p>About the video: you’ll see a short sample clip (provided by the instructor). This is used here to practice adding video on a web page.</p>
-    </section>
+    <h3>Course Sample Video</h3>
+    <video controls poster="faraz-image.png" class="media">
+      <source src="VideoSample.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <p>This video shows the instructor’s sample clip playing inside the page.</p>
 
-    <section class="card">
-      <h2>Audio</h2>
-      <audio controls>
-        <source src="AudioSample.mp3" type="audio/mpeg" />
-        Your browser does not support the audio element. You can <a href="AudioSample.mp3">download the audio</a> instead.
-      </audio>
-      <p>About the audio: this plays a short sample audio file (provided by the instructor). This is used here to practice adding audio on a web page.</p>
-    </section>
+    <h3>Course Sample Audio</h3>
+    <audio controls class="media">
+      <source src="AudioSample.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+    <p>This audio plays the instructor’s sample sound file.</p>
+  </section>
 
-    <footer>
-      <hr />
-      <p><strong>Validation Tip:</strong> Use the <a href="https://validator.w3.org/" target="_blank" rel="noopener">W3C HTML Validator</a>. If it flags anything, read the message and fix it in <span class="code">index.html</span>.</p>
-      <p class="note">© 2025 Faraz Akhtar • Simple, accessible layout for easy reading.</p>
-    </footer>
-  </main>
+  <footer class="wrap">
+    <hr>
+    <p>Helpful link: <a href="https://www.w3schools.com/html" target="_blank" rel="noopener">HTML Tutorial</a></p>
+  </footer>
 </body>
 </html>
